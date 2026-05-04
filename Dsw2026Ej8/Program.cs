@@ -1,5 +1,6 @@
 ﻿using Dsw2026Ej8.Ejercicio1;
 using Dsw2026Ej8.Ejercicio2;
+using Dsw2026Ej8.Ejercicio3;
 
 namespace Dsw2026Ej8
 {
@@ -14,6 +15,11 @@ namespace Dsw2026Ej8
             Console.WriteLine(Problema2.CrearResumenVenta(321, "Palta", 3, 3000));
 
             Console.WriteLine("\n----PROBLEMA 3----\n");
+            var prod1 = new Product(123, "Picadillo", 9.99m);
+            string resultado = Problema3.CompararCopias(3, prod1);
+            Console.WriteLine(resultado);
+
+
             Console.WriteLine("\n----PROBLEMA 4----\n");
             Console.WriteLine("\n----PROBLEMA 5----\n");
             Console.WriteLine("\n----PROBLEMA 6----");

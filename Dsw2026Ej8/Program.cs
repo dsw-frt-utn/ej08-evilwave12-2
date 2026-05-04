@@ -1,4 +1,5 @@
-﻿using Dsw2026Ej8.Problema1;
+﻿using Dsw2026Ej8.Ejercicio1;
+using Dsw2026Ej8.Ejercicio2;
 
 namespace Dsw2026Ej8
 {
@@ -6,7 +7,16 @@ namespace Dsw2026Ej8
     {
         static void Main(string[] args)
         {
-            Console.WriteLine(ProductHelper.ObtenerEtiquetaProducto(123,"picadillo",9.99m));
+            Console.WriteLine("----PROBLEMA 1----\n");
+            Console.WriteLine(ProductHelper.ObtenerEtiquetaProducto(123,"Picadillo",9.99m));
+            
+            Console.WriteLine("\n----PROBLEMA 2----\n");
+            Console.WriteLine(Problema2.CrearResumenVenta(321, "Palta", 3, 3000));
+
+            Console.WriteLine("\n----PROBLEMA 3----\n");
+            Console.WriteLine("\n----PROBLEMA 4----\n");
+            Console.WriteLine("\n----PROBLEMA 5----\n");
+            Console.WriteLine("\n----PROBLEMA 6----");
         }
     }
 }

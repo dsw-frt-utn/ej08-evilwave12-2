@@ -3,7 +3,7 @@ using Dsw2026Ej8.Ejercicio2;
 using Dsw2026Ej8.Ejercicio3;
 using Dsw2026Ej8.Ejercicio4;
 using Dsw2026Ej8.Ejercicio5;
-//using Dsw2026Ej8.Ejercicio6;
+using Dsw2026Ej8.Ejercicio6;
 
 namespace Dsw2026Ej8
 {
@@ -35,6 +35,7 @@ namespace Dsw2026Ej8
             Console.WriteLine(Problema5.ObtenerImporteFinal(s2)); // 900
 
             Console.WriteLine("\n----PROBLEMA 6----");
+            Console.WriteLine(Problema6.NormalizarCodigoProducto("ab 123 x"));
         }
     }
 }

@@ -2,7 +2,7 @@
 using Dsw2026Ej8.Ejercicio2;
 using Dsw2026Ej8.Ejercicio3;
 using Dsw2026Ej8.Ejercicio4;
-//using Dsw2026Ej8.Ejercicio5;
+using Dsw2026Ej8.Ejercicio5;
 //using Dsw2026Ej8.Ejercicio6;
 
 namespace Dsw2026Ej8
@@ -28,7 +28,11 @@ namespace Dsw2026Ej8
             Console.WriteLine(Problema4.CalcularPromedio(4, 6, -12));
 
             Console.WriteLine("\n----PROBLEMA 5----\n");
+            Sale s1 = new RetailSale(1000);
+            Sale s2 = new WholesaleSale(1000);
 
+            Console.WriteLine(Problema5.ObtenerImporteFinal(s1)); // 1000
+            Console.WriteLine(Problema5.ObtenerImporteFinal(s2)); // 900
 
             Console.WriteLine("\n----PROBLEMA 6----");
         }

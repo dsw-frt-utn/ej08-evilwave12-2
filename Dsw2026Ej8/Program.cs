@@ -1,6 +1,9 @@
 ﻿using Dsw2026Ej8.Ejercicio1;
 using Dsw2026Ej8.Ejercicio2;
 using Dsw2026Ej8.Ejercicio3;
+using Dsw2026Ej8.Ejercicio4;
+//using Dsw2026Ej8.Ejercicio5;
+//using Dsw2026Ej8.Ejercicio6;
 
 namespace Dsw2026Ej8
 {
@@ -19,9 +22,14 @@ namespace Dsw2026Ej8
             string resultado = Problema3.CompararCopias(3, prod1);
             Console.WriteLine(resultado);
 
-
             Console.WriteLine("\n----PROBLEMA 4----\n");
+            Console.WriteLine(Problema4.CalcularPromedio(null,-1,10));
+            Console.WriteLine(Problema4.CalcularPromedio(2, null, 3));
+            Console.WriteLine(Problema4.CalcularPromedio(4, 6, -12));
+
             Console.WriteLine("\n----PROBLEMA 5----\n");
+
+
             Console.WriteLine("\n----PROBLEMA 6----");
         }
     }
